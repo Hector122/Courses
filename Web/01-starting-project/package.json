@@ -11,19 +11,21 @@
   "dependencies": {
     "react": "^18",
     "react-dom": "^18",
-    "next": "^16.2.7"
+    "next": "^16.4.5"
   },
   "devDependencies": {
     "eslint": "^9",
-    "eslint-config-next": "^16.2.7"
+    "eslint-config-next": "^16.4.5"
   },
   "overrides": {
     "flatted": "^3.4.2",
     "rollup": "^4.59.0",
     "glob": "^10.5.0",
-    "minimatch": "^9.0.7",
+    "minimatch": "^11.0.8",
     "tar-fs": "^2.1.4",
     "picomatch": "^4.0.2",
-    "postcss": "^8.5.10"
+    "postcss": "^8.5.10",
+    "cross-spawn": "^7.1.1",
+    "source-map-js": "^1.2.2"
   }
 }

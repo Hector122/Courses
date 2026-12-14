@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "bootstrap": "^5.3.3",
-    "next": "^16.2.7",
+    "next": "^16.4.5",
     "react": "^19.0.0",
     "react-bootstrap": "^2.10.6",
     "react-dom": "^19.0.0"
@@ -21,16 +21,18 @@
     "@types/react-bootstrap": "^0.32.37",
     "@types/react-dom": "^19",
     "eslint": "^9.39.4",
-    "eslint-config-next": "^16.2.7",
+    "eslint-config-next": "^16.4.5",
     "typescript": "^5"
   },
   "overrides": {
     "flatted": "^3.4.2",
     "rollup": "^4.59.0",
     "glob": "^10.5.0",
-    "minimatch": "^9.0.7",
+    "minimatch": "^11.0.8",
     "tar-fs": "^2.1.4",
     "picomatch": "^2.3.2",
-    "postcss": "^8.5.10"
+    "postcss": "^8.5.10",
+    "cross-spawn": "^7.1.1",
+    "source-map-js": "^1.2.2"
   }
 }
